@@ -18,12 +18,10 @@ Making TWRPS (Obviously), I like animals, Spending time with my family and frien
 Also see my Contributors file for more
 
 ## Current Devices i own
- - Google Pixel 10 Degoogled (Current Main Phone)
- - Google Pixel 10a Degoogled (Current Secondary Phone)
- - Samsung Galaxy A52s Degoogled (Other Phone)
- - Samsung Galaxy A13 Degoogled (Other Phone)
- - Samsung Galaxy A12 Nacho Degoogled (Other Phone)
+ - Google Pixel 10 (Current Main Phone)
+ - Google Pixel 10a  (Current Secondary Phone)
+ - Samsung Galaxy A13 (Other Phone)
  - Samsung Galaxy A20e (Android 11 App Test Phone)
- - Samsung Chromebook 4 (Productivity)
- - Honor Pad 10 (Current Main Tablet)
- - Amazon Fire 10 13th gen (Current Secondary Tablet)
+ - Samsung Chromebook 4 (Lubuntu)
+ - Honor Pad X9 Max (Current Main Tablet)
+ - Alexa Tablet 11 2026 (Current Secondary Tablet)
